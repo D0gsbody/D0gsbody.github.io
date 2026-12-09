@@ -85,3 +85,4 @@ Latest build is 2.0.10.1 at 26/04/2026 11:46:14 | missionaborted_imdbScrapeGotHa
 Latest build is 2.0.11.1 at 19/11/2026 19:29:43 | nov2026 
 Latest build is 2.0.12.1 at 05/12/2026 17:06:09 | plot gathering fixed  
 Latest build is 2.0.13.1 at 06/12/2026 15:25:18 | scraping hardened with retries  
+Latest build is 2.0.14.1 at 09/12/2026 19:34:26 | html restyled web navigation fixed  
